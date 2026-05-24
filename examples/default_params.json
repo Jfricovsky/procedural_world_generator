@@ -1,0 +1,48 @@
+{
+  "_comment": "Default parameters for Procedural World Generator v3.2. Pass to generate_world(params=...).",
+  "width":  512,
+  "height": 512,
+
+  "elevation_noise": {
+    "scale": 0.042, "octaves": 6, "persistence": 0.55, "lacunarity": 2.1
+  },
+  "temperature_noise": {
+    "_comment": "Ultra-low scale → large game-map zones (~80-120 tile wavelength).",
+    "scale": 0.012, "octaves": 2, "persistence": 0.50, "lacunarity": 2.0
+  },
+  "moisture_noise": {
+    "scale": 0.014, "octaves": 2, "persistence": 0.55, "lacunarity": 2.0
+  },
+
+  "_comment_bias": "Low bias keeps desert possible; RL curator fine-tunes from this baseline.",
+  "temperature_bias": 0.0,
+  "moisture_bias":    0.05,
+
+  "biome_input_sigma":  0.8,
+  "biome_score_sigma":  0.5,
+  "biome_min_frac":     0.030,
+  "biome_region_sigma": 1.0,
+  "biome_min_patch":    20,
+
+  "use_diffusion_refinement": true,
+  "diffusion_strength":       0.50,
+
+  "use_rl_curator":          true,
+  "use_rl_pois":             true,
+  "rl_model_path":           "models/poi_placer_ppo.zip",
+  "rl_headwater_model_path": "models/headwater_selector_ppo.zip",
+
+  "num_rivers":      12,
+  "num_pois":        22,
+  "min_poi_distance": 27.0,
+
+  "generate_roads": true,
+  "road_width":     2,
+
+  "cave_params": {
+    "enabled":     true,
+    "density":     0.335,
+    "iterations":  3,
+    "noise_scale": 0.115
+  }
+}

@@ -1,0 +1,12 @@
+# Godot 4
+.godot/
+.import/
+*.translation
+
+# Generated world (user creates locally)
+data/world_data.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

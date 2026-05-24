@@ -1,0 +1,51 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.json
+*.png
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated artifacts (keep examples/*.json)
+artifacts/
+output/
+*.png
+*.jpg
+world_data.json
+output/**/*.json
+
+# Allow committed config / examples
+!examples/
+!examples/**/*.json
+
+# Godot
+.godot/
+export_presets.cfg
+*.import

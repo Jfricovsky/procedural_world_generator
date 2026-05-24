@@ -1,0 +1,12 @@
+numpy
+opensimplex
+scipy
+pillow
+matplotlib
+streamlit
+scikit-learn
+plotly
+pandas
+gymnasium>=0.29
+stable-baselines3>=2.2
+torch
